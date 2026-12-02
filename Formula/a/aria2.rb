@@ -1,9 +1,11 @@
 class Aria2 < Formula
   desc "Download with resuming and segmented downloading"
   homepage "https://aria2.github.io/"
-  url "https://github.com/aria2/aria2/releases/download/release-1.37.0/aria2-1.37.0.tar.xz"
-  sha256 "60a420ad7085eb616cb6e2bdf0a7206d68ff3d37fb5a956dc44242eb2f79b66b"
+  url "https://github.com/motrixapp/aria2/archive/refs/tags/v1.37.0-motrix.27.tar.gz"
+  version "1.37.0-motrix.27"
+  sha256 "78a92e117885a7ce3f85e115adbbae1fcb8a602133d2f9c116a6add2605e8167"
   license "GPL-2.0-or-later"
+  head "https://github.com/motrixapp/aria2.git", branch: "main"
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
@@ -15,14 +17,9 @@ class Aria2 < Formula
     sha256 cellar: :any, x86_64_linux:      "8b2b6695b94dcc945544d0288737052ce347360c056e602eae69f46850038969"
   end
 
-  head do
-    url "https://github.com/aria2/aria2.git", branch: "master"
-
-    depends_on "autoconf" => :build
-    depends_on "automake" => :build
-    depends_on "libtool" => :build
-  end
-
+  depends_on "autoconf" => :build
+  depends_on "automake" => :build
+  depends_on "libtool" => :build
   depends_on "pkgconf" => :build
   depends_on "c-ares"
   depends_on "libssh2"
@@ -36,6 +33,7 @@ class Aria2 < Formula
   end
 
   on_linux do
+    depends_on "gettext" => :build
     depends_on "zlib-ng-compat"
   end
 
@@ -47,11 +45,7 @@ class Aria2 < Formula
   def install
     ENV.append "LIBS", "-framework Security" if OS.mac?
 
-    if build.head?
-      ENV.append_to_cflags "-march=native -O3 -pipe -flto=auto"
-
-      system "autoreconf", "--force", "--install", "--verbose"
-    end
+    inreplace "configure.ac", /(AC_INIT\(\[aria2\],\[)[\d.]+(.*)/, "\\1#{version}\\2"
 
     args = %w[
       --disable-silent-rules
@@ -65,6 +59,7 @@ class Aria2 < Formula
       --with-openssl
     ]
 
+    system "autoreconf", "--force", "--install", "--verbose"
     system "./configure", *args, *std_configure_args
     system "make", "install"
 
