@@ -7,6 +7,11 @@ class Oras < Formula
   license "Apache-2.0"
   head "https://github.com/oras-project/oras.git", branch: "main"
 
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
     manifest_sha256 "f543f8cf3a64063d3184ccd9aa2d70d40901c4ba3c9a89aae089558d198d2e43"
