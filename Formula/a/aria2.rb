@@ -9,12 +9,12 @@ class Aria2 < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
-    rebuild 2
-    sha256 cellar: :any, arm64_golden_gate: "4ae1cad8120ecebf7f08071de060011ca2a8dd85ff4a21877bd49462cd0c2c86"
-    sha256 cellar: :any, arm64_tahoe:       "959efa267a520cb1fd8327819bcb86ec9357cb68a4e56e570e42dde4bc1a2cd9"
-    sha256 cellar: :any, arm64_sequoia:     "e56413d219bb665cf36b9653882ed0e62ce5dca58ec53b46ae8afff951636e00"
-    sha256 cellar: :any, arm64_linux:       "b2822e639ef3aaec91f37597b5f397c586ab68728044efbe0f5aaf486f3dfcd8"
-    sha256 cellar: :any, x86_64_linux:      "8b2b6695b94dcc945544d0288737052ce347360c056e602eae69f46850038969"
+    manifest_sha256 "478fed4601d55f22d1922e52fd6072eef3fe29068a4c1abbb07741d7c6c217a7"
+    sha256 cellar: :any, arm64_golden_gate: "9bec5619841b1e1e769a6192e48cddd526522eb6d630d61349e8e624a0103417"
+    sha256 cellar: :any, arm64_tahoe:       "c58309782fa827f12609690d634ce8c077c91c3e357855671f111b764b21095c"
+    sha256 cellar: :any, arm64_sequoia:     "68f20ddc61f97205789290b61448ba712a5cb60d23843498fc0f5d2cc9c226ca"
+    sha256 cellar: :any, arm64_linux:       "19c7e2c7b2c7a66f9954b847e640c8ed36871d4bafb1056e14d39a9ed919ab2c"
+    sha256 cellar: :any, x86_64_linux:      "f9acbb0b1eedafbbb450da80f61a1728963f30377b3bda83c53e2e880f00bc48"
   end
 
   depends_on "autoconf" => :build
