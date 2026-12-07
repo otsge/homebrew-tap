@@ -2,8 +2,8 @@ class Aria2Next < Formula
   desc "Redefining the next generation of aria2"
   homepage "https://github.com/AnInsomniacy/aria2-next"
   url "https://github.com/AnInsomniacy/aria2-next.git",
-      tag:      "v3.1.3",
-      revision: "8b05105a94f713b1668752dba1c80ee0861777ec"
+      tag:      "v3.1.4",
+      revision: "05652c40f23fc0f26457e027ec7edbf04274aaf7"
   license "GPL-2.0-or-later"
   head "https://github.com/AnInsomniacy/aria2-next.git", branch: "main"
 
