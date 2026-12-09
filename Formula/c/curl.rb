@@ -15,12 +15,12 @@ class Curl < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
-    rebuild 1
-    sha256 cellar: :any, arm64_golden_gate: "7bbb776d020102eff679962e7e09590c98578dab3acb2b0a36d0fa7c478ef87b"
-    sha256 cellar: :any, arm64_tahoe:       "e0d43b16c82a587aa69454a1c601fb9d4660c5683369a041f5bc739b4a59ead6"
-    sha256 cellar: :any, arm64_sequoia:     "37ba0579afdc1b91c5ac95d64b995c41800e1985bd4362d958fc15970b35dc75"
-    sha256 cellar: :any, arm64_linux:       "8bda2b7cb41e6c98874259e67d3f39ef2325da191eef67af0e08d08d04ef9660"
-    sha256 cellar: :any, x86_64_linux:      "c665eda45f44b2fa522610d93050589a6ea091e7f1f4df634b8f4e0ab98724ef"
+    manifest_sha256 "4c67a89ef17adbce4774c4a9131ad2d2dafe9745c64ba14fc32102116f9f470d"
+    sha256 cellar: :any, arm64_golden_gate: "a7b3acadb9691122e14644c98f5ca352897fec721cf547fe9af9eaee0e131173"
+    sha256 cellar: :any, arm64_tahoe:       "c101f7a2cae217176cc213213e050944fc021a620b81ad0e2d014599838a61b4"
+    sha256 cellar: :any, arm64_sequoia:     "d3e52d592266798167d57676ec35f637e3e79883f047eef93c2b3d05d95b791d"
+    sha256 cellar: :any, arm64_linux:       "e94d477f6ad99abf43197fea1cfc58f5489610f1408ae9157a3b6299fe66cd43"
+    sha256 cellar: :any, x86_64_linux:      "6dd5fd706bb404645914d00b5cd82f72d95bd8407fc1dae9c8e6b58fcb1b77cf"
   end
 
   head do
