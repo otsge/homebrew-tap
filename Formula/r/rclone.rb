@@ -8,11 +8,12 @@ class Rclone < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b05d19dcb2090b8a6173a2e21c06f05553ce9b3b8c0928d76a1dfefcc9e1c92a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f41018a2933bfa1201370c8ca1f106a633bdcbbb0b279cbba44faafd75cb8f51"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "df2f48d8e3abb0604f21004cee2ad22a60a0dd402fe81fa17eca2e63e9210c31"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d16e7fd1e9bc5c214f55dfdb80eb1480e71fe2edc1b77f23783437fcd6089db2"
-    sha256 cellar: :any,                 x86_64_linux:      "c5fea0f6bd18bc43b890185cb8cd35e4e026a361f0865126396c9f586ab10565"
+    manifest_sha256 "756eebb042df8e526570b2cd867b2a56a087d89255edbd8fa93455f4fa6b09b3"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2d7c4ec6b12bd0239cdd0f4b954e6cd793bf2c3a1ef777bae50580eb0e18282c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "924d84062165992432432012edf8a241d2e11e9debe5fac63797fe36e3bfdc52"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4369226a85bd996506bf0b8be9f1c00e29cea8b59b025bed7b5f204da101c59d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "6a78be02840da5f49ce2010743a43e2f6f48f0ffed43d3e461bc61bd8138712a"
+    sha256 cellar: :any,                 x86_64_linux:      "e690eb76bd0acddbb5381fa1fbdc7b9884f56a07ab249899eaff6173b5d326df"
   end
 
   depends_on "go" => :build
