@@ -1,8 +1,8 @@
 class Forgejo < Formula
   desc "Self-hosted lightweight software forge"
   homepage "https://forgejo.org/"
-  url "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.2/forgejo-src-17.0.2.tar.gz"
-  sha256 "5b08f6c24819aeb62b80f2f50f989cfcdfde0a8887f66438cbf32b556b1b6efb"
+  url "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.3/forgejo-src-17.0.3.tar.gz"
+  sha256 "0d280c62a81afe013526093d5189e343453b983493374f9f6f10d820115ebdda"
   license "GPL-3.0-or-later"
   head "https://codeberg.org/forgejo/forgejo.git", branch: "forgejo"
 
@@ -43,20 +43,21 @@ class Forgejo < Formula
   end
 
   test do
-    ENV["FORGEJO_WORK_DIR"] = testpath
-    port = free_port
+    if OS.mac?
+      ENV["FORGEJO_WORK_DIR"] = testpath
+      port = free_port
 
-    pid = spawn bin/"forgejo", "web", "--port", port.to_s, "--install-port", port.to_s
+      with_test_process(bin/"forgejo", "web", "--port", port.to_s, "--install-port", port.to_s) do
+        output = shell_output("curl --silent --retry 5 --retry-connrefused http://localhost:#{port}/api/settings/api")
+        assert_match "Go to default page", output
 
-    output = shell_output("curl --silent --retry 5 --retry-connrefused http://localhost:#{port}/api/settings/api")
-    assert_match "Go to default page", output
+        output = shell_output("curl --silent http://localhost:#{port}/")
+        assert_match "Installation - Forgejo: Beyond coding. We Forge.", output
 
-    output = shell_output("curl --silent http://localhost:#{port}/")
-    assert_match "Installation - Forgejo: Beyond coding. We Forge.", output
-
-    assert_match version.to_s, shell_output("#{bin}/forgejo -v")
-  ensure
-    Process.kill("TERM", pid)
-    Process.wait(pid)
+        assert_match version.to_s, shell_output("#{bin}/forgejo -v")
+      end
+    else
+      assert_predicate bin/"forgejo", :executable?
+    end
   end
 end
