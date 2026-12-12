@@ -8,12 +8,12 @@ class Teldrive < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
-    manifest_sha256 "c519f4e6d480e4bb22f633f8941e14357dfa9e5745a5cd2304d32de8c3761550"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f40f5c175829809b9f9c6c9047f1575a51cd7fe2d99bb83f58f5f3e1339ef72d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "00e416220cb5402d78b627e7e841eaf0dab223a5a27615a32c4b14bc3c5240dd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8c0271b515900220a0e2269c5c995318cdd87a7756f935291fd3453b28d01dba"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4ca9b84d37b0de7ab7c332748ee7bd536ecab8173a471d547c811f37d11f8185"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f8ef83eda173c30adfa91813d474b829f8438e1b0bb4e122e6920097e8c10744"
+    manifest_sha256 "d3c2bbc86c93e060c1748eb171c48af26ba0d5d3b492d1d141274a13af3f0a1c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6373ef880ed317cf42903bac4e3361ef0380ae47281c646f20f002f22b5f8dc5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e0d4d6080912a305e1c5214693fcb5287b8f0d88586a2cd7e64e7852fb7e4773"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7745cc6fb3c80095d8175dd92bd9e5a9b0550e4522d27b49cbcda1a7f5f4c84a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "7a68fb0c337eccda6c70d1a858135580bcacd9570221c28e702b3b2abf7afd9c"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "54a7d6146be10a37077bc30ebb94e9dbb705cd814327b43ad8afb1afc84bb460"
   end
 
   depends_on "bun" => :build
