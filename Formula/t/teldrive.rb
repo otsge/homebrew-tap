@@ -2,8 +2,8 @@ class Teldrive < Formula
   desc "Organizer for your telegram files"
   homepage "https://github.com/tgdrive/teldrive"
   url "https://github.com/tgdrive/teldrive.git",
-        tag:      "2.0.18",
-        revision: "bc927ab27d39ce97a11462b5d36a4ede272e8ba8"
+        tag:      "2.0.19",
+        revision: "642125107616fd6a18a0caa45bebcaf1ae6aec3a"
   license "MIT"
 
   bottle do
