@@ -9,10 +9,10 @@ class Aria2Next < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
-    manifest_sha256 "6a69c925f8d81175c26ee2ae0c33937ccbea942f6594b386a541503e691a55dc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f7463a034ef1c150ec48914e7c1bc11890c625b718449d9e5f365796876077dc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "44c78159c303bd1b5ec89fd9b3a2b42e83ff7daab7084b4ed9b0baf853a132b4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "59edf6b3c31c68e9d22ca9c127fb44c3bcc593f99fa2eac2ec8251ad97084da6"
+    manifest_sha256 "528e61cb41b99756e26b6888fb9da30ab12973a55290e993e21c4fd4b52649d4"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "73f70a206bbe58af2322dee0607efb0a99c22afa1ca0b5a6e95f289339c3587f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9a6cafd1890d887845c78c2e67dcb4502c7907fb3a454cba79fe2121cf06f305"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c09f0085f475cca9b6dfaa709ef8aa8e07b782bccffd29f3d7566d29513dcd05"
   end
 
   depends_on "cmake" => :build
