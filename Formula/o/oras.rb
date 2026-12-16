@@ -14,12 +14,12 @@ class Oras < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
-    manifest_sha256 "f543f8cf3a64063d3184ccd9aa2d70d40901c4ba3c9a89aae089558d198d2e43"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2798c8f95fd35a7851a4d3e6a1c14b1a6c2ffaefbcee232dcee112b76dc6b574"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "89639a7f3216221d9fa2156a056dde8884560543cdeaa16f6f4e68814317e657"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0317bfb527705f620a2e92bcf41cd9297297a77cd026e8ed0f85c652c6440250"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "49ac6fb36151919be22ac13eea9028b173d7a5b9002ba6a9bcbc047891d8c157"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "29571e672ebbb163b816807f23ba42e01a6550b637858c16afb2e7703b3d550d"
+    manifest_sha256 "bbd7a3619347168ab6a000d4dd8b3e4d796e55f31b9c7db3e3fe44a899ef0b59"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dc3b2d1f2b7f49b538935a6f566d9c12318e44afdcadd4c85c0eafdf1ad3e4b1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "58264930bcb6176dbd0e05a72deda66c2fc9836f46437db17468f6e1b15b5da3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d28a90db813002b9d1927288fe34fc9d3c14861625d622b8b914b64d6bf6fea3"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "442a2c702c5e9a3d44e5735bdc44caaf896d10045a54d7b562b18fdfc460b5dc"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "5f9248c70a0cc06296b80aca5094a0bdf042ccf8e5bb0b9dd50033400468ee4a"
   end
 
   depends_on "go" => :build
