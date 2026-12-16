@@ -2,8 +2,8 @@ class Oras < Formula
   desc "OCI Registry As Storage"
   homepage "https://oras.land"
   url "https://github.com/oras-project/oras.git",
-        tag:      "v1.4.0",
-        revision: "fdeb304ddeeb29f6cc9200457b8775908471c3ad"
+        tag:      "v1.5.0",
+        revision: "85bcd54c913eacf63fee3fd559252d2f5a3211b6"
   license "Apache-2.0"
   head "https://github.com/oras-project/oras.git", branch: "main"
 
