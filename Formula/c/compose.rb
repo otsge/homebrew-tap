@@ -17,9 +17,17 @@ class Compose < Formula
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
+  uses_from_macos "swift" => :build
+
+  deny_network_access!
+
+  def fetch
+    system "swift", "package", "resolve", "--disable-sandbox"
+  end
+
   def install
     system "make", "stamp"
-    system "swift", "build", "-c", "release", "--product", "compose", *std_swift_args
+    system "swift", "build", "--product", "compose", *std_swift_args
 
     plugin_dir = libexec/"container-plugins/compose"
 
@@ -28,9 +36,10 @@ class Compose < Formula
   end
 
   post_install_steps do
-    mkdir_p "{{HOMEBREW_PREFIX}}/libexec/container-plugins"
-    symlink "{{libexec}}/container-plugins/compose", "{{HOMEBREW_PREFIX}}/libexec/container-plugins/compose",
-            overwrite: true
+    mkdir_p "libexec/container-plugins", base: :homebrew_prefix
+    symlink "libexec/container-plugins/compose", "libexec/container-plugins/compose",
+            source_base: :opt_prefix, target_base: :homebrew_prefix,
+            overwrite: true, remove_on_uninstall: true
   end
 
   test do
