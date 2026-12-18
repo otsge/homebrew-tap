@@ -9,8 +9,10 @@ class Compose < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4c27e60d99360edcd39009634c3e646e32bb1b0af3ac3fdb83031e73bb0f6377"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c90585b862f445c1acd7e85859036871265c22d520468ccfae075057677a9de1"
+    rebuild 1
+    manifest_sha256 "43729497337544b5f92598f7ab3e07d81c54b3694995dcb79bbf6fd17a02718b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0de36d202a99bc653a497204b7efff750ac9638bec84bca286a09f32d4ef1812"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6d95ca6dbb2ce5660ff83f224a56883aecda7f5db1fc3ad8607a5ac2ace34579"
   end
 
   depends_on xcode: ["26.0", :build]
