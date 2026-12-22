@@ -1,9 +1,9 @@
 class Aria2 < Formula
   desc "Download with resuming and segmented downloading"
   homepage "https://aria2.github.io/"
-  url "https://github.com/motrixapp/aria2/archive/refs/tags/v1.37.0-motrix.28.tar.gz"
-  version "1.37.0-motrix.28"
-  sha256 "efe9325196062ed6775266bc52fc42aa584312814e6094bf1dd62715ba3dfbe0"
+  url "https://github.com/motrixapp/aria2/archive/refs/tags/v1.37.0-motrix.29.tar.gz"
+  version "1.37.0-motrix.29"
+  sha256 "19ec1417bd0eedaf465defd5d756f11bbf047b442f1657e22a9dd33ddaa9ebbd"
   license "GPL-2.0-or-later"
   head "https://github.com/motrixapp/aria2.git", branch: "main"
 
