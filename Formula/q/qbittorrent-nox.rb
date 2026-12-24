@@ -1,8 +1,8 @@
 class QbittorrentNox < Formula
   desc "Headless peer to peer Bitorrent client (libtorrent-rasterbar 2.0.x)"
   homepage "https://www.qbittorrent.org/"
-  url "https://github.com/qbittorrent/qBittorrent/archive/refs/tags/release-5.3.1.tar.gz"
-  sha256 "5b97c28f890a86788288cbcdf2b1f587e4804c8383f97e0f7aa8c5f2f4e2af68"
+  url "https://github.com/qbittorrent/qBittorrent/archive/refs/tags/release-5.3.2.tar.gz"
+  sha256 "11ea87efc3fb11d462a02310e0d950450ea7c461989a445b27b357b3b1dceaa5"
   license "GPL-2.0-or-later"
   head "https://github.com/qbittorrent/qBittorrent.git", branch: "master"
 
