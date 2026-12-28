@@ -2,8 +2,8 @@ class VdfCli < Formula
   desc "Command-line interface for Video Duplicate Finder"
   homepage "https://github.com/0x90d/videoduplicatefinder"
   url "https://github.com/0x90d/videoduplicatefinder.git",
-      tag:      "v4.1.1",
-      revision: "21ec967e2e108bb9a2f09f937be000fb1e2c3615"
+      tag:      "v4.2.1",
+      revision: "8e41d583c3c664f042bd9a36d41931909677465b"
   license "CPL-1.0"
   head "https://github.com/0x90d/videoduplicatefinder.git", branch: "master"
 
@@ -20,6 +20,7 @@ class VdfCli < Formula
   depends_on "ffmpeg"
   depends_on :macos
   depends_on "openssl@4"
+  depends_on "zstd"
 
   def install
     dotnet = Formula["dotnet"]
