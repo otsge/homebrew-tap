@@ -8,12 +8,12 @@ class Forgejo < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
-    manifest_sha256 "05b7b73f1710fe30f1a8bcc636459a886ee4498ddcdfd6388d53057b003a6939"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0d68b27a2ef800fbcb0666e6cdc580aa462293e0315d0626effe9626ed22a1bc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5c4d3273b90bc39cb262384a1f24e7406a0862a1bc913ed806d0422741a4c9f6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0852316f28c5cdb0989645f81bccd26602e0a4ff80d2a729541c331d67602e92"
-    sha256 cellar: :any,                 arm64_linux:       "6c50b8a61774168bd3b536345d96e9b44df899a58c395f09fe66fa0af0701c5b"
-    sha256 cellar: :any,                 x86_64_linux:      "43edc370a1ece9988572c1f68921730002031240270f0660e03f5d015a6251bc"
+    manifest_sha256 "9703129072b15e80bba014639822c636d33457b1c045d253bcbba4e3a9fe65bf"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0a62581ec44fbf314f41336fc477cb455c747cdeb645618d5e4a6fa0742b28d8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "be5a3f01f4f54b88cb4980f96d9acd5d790b8aaae3e0ad27c9b368c05e94bdc1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7a85531653b2fbdf7fba8eb5eb336e3e9151e88cfcc1dc87e54a03eaf8fd6eb6"
+    sha256 cellar: :any,                 arm64_linux:       "51f63eb745c02e260207da0b9b49091f7e00cb5cb15928e16fa91897a02f6d77"
+    sha256 cellar: :any,                 x86_64_linux:      "de35ad18a14654f09ae77f4144e07980048dbd770f18203f509344ea96623400"
   end
 
   depends_on "go" => :build
