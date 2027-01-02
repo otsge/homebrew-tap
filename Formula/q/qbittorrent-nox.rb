@@ -8,10 +8,10 @@ class QbittorrentNox < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/tap"
-    manifest_sha256 "25683ca902fd89feb230faa190ce849d9240222a75271dc36d586799163dfc1f"
-    sha256 arm64_golden_gate: "27c1e8d2347a7c909f2169a487002f94d3d2da45810d5654f6835c77dee0db36"
-    sha256 arm64_tahoe:       "828be59770fbd5f55814c813d6657f6d6f7e8a2f1c7a6a5ead56b4b9956aa1a9"
-    sha256 arm64_sequoia:     "e61c708b342e97f59537abfa20b4cfd1e66286279ddb8a49b8f059e07caba2d8"
+    manifest_sha256 "f598e715515436d01e4b4fa194a28b6eebb1b7a42ccaf0e7b0f9f67380db5c3a"
+    sha256 arm64_golden_gate: "7d416c904cabefcea859bf1b9538e4c9c653baf87c9339846378c2b89255f1a4"
+    sha256 arm64_tahoe:       "92179f909def72be3f97fc1442dbb943e40cd0fcf8ef0b641f069d9dfaadfb94"
+    sha256 arm64_sequoia:     "62c80d404cbed4b1c5259b695147265f82e07983aed8ac5d7408ba793373aa7e"
   end
 
   depends_on "boost" => :build
